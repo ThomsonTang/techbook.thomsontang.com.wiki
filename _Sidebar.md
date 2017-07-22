@@ -1,4 +1,4 @@
 ## 计算机基础
 
-- Computer Systems: A Programmer's Perspective
+- 深入理解计算机系统
   - [Virtual Memory]()
